@@ -1,9 +1,0 @@
-x64/
-traj.csv traj3.csv
-*.exe
-*.pdb
-*.obj
-pupu.vcxproj.user
-traj.csv traj3.csv traj3_rk4.csv
-*.exe
-x64/
